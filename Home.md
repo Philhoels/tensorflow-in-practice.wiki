@@ -1,4 +1,4 @@
-# TensorFlow in practice specialization
+# [TensorFlow in practice specialization](https://www.coursera.org/specializations/tensorflow-in-practice)
 
 ## What I learned
 
@@ -16,7 +16,7 @@ In this four-course Specialization, I explored exciting opportunities for AI app
 
 ## The specialization consists of 4 courses
 
-### *Course 1*: **Introduction to TensorFlow for Artificial Intelligence, Machine Learning, and Deep Learning**
+### *Course 1*: **[Introduction to TensorFlow for Artificial Intelligence, Machine Learning, and Deep Learning](https://www.coursera.org/learn/introduction-tensorflow)**
 
 #### What I learned
 
