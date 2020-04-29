@@ -16,7 +16,7 @@ In this four-course Specialization, I explored exciting opportunities for AI app
 
 ## The specialization consists of 4 courses
 
-### *Course 1*: **[Introduction to TensorFlow for Artificial Intelligence, Machine Learning, and Deep Learning](https://www.coursera.org/learn/introduction-tensorflow)**
+### *Course 1*: **[Introduction to TensorFlow for Artificial Intelligence, Machine Learning, and Deep Learning](https://github.com/Philhoels/tensorflow-in-practice/tree/master/TensorFlow%20in%20Practice%20Specialization/Course%201%20-%20Introduction%20to%20TensorFlow%20for%20Artificial%20Intelligence%2C%20Machine%20Learning%2C%20and%20Deep%20Learning)**
 
 #### What I learned
 
@@ -57,7 +57,7 @@ Using Real-world Images
 
 Last week you saw how to improve the results from your deep neural network using convolutions. It was a good start, but the data you used was very basic. What happens when your images are larger, or if the features aren’t always in the same place? Andrew and Laurence discuss this to prepare you for what you’ll learn this week: handling complex images!
 
-### *Course 2*: **Convolutional Neural Networks in TensorFlow**
+### *Course 2*: **[Convolutional Neural Networks in TensorFlow](https://github.com/Philhoels/tensorflow-in-practice/tree/master/TensorFlow%20in%20Practice%20Specialization/Course%202%20-%20Convolutional%20Neural%20Networks%20in%20TensorFlow)**
 
 #### What I learned
 
@@ -95,7 +95,7 @@ Multiclass Classifications
 
 You've come a long way, Congratulations! One more thing to do before we move off of ConvNets to the next module, and that's to go beyond binary classification. Each of the examples you've done so far involved classifying one thing or another -- horse or human, cat or dog. When moving beyond binary into Categorical classification there are some coding considerations you need to take into account. You'll look at them this week!
 
-### *Course 3*: **Natural Language Processing in TensorFlow**
+### *Course 3*: **[Natural Language Processing in TensorFlow](https://github.com/Philhoels/tensorflow-in-practice/tree/master/TensorFlow%20in%20Practice%20Specialization/Course%203%20-%20Natural%20Language%20Processing%20in%20TensorFlow)**
 
 #### What I learned
 
@@ -132,7 +132,7 @@ Sequence models and literature
 Taking everything that you've learned in training a neural network based on NLP, we thought it might be a bit of fun to turn the tables away from classification and use your knowledge for prediction. Given a body of words, you could conceivably predict the word most likely to follow a given word or phrase, and once you've done that, to do it again, and again. With that in mind, this week you'll build a poetry generator. It's trained with the lyrics from traditional Irish songs, and can be used to produce beautiful-sounding verse of it's own!
 
 
-### *Course 4*: **Sequences, Time Series and Prediction**
+### *Course 4*: **[Sequences, Time Series and Prediction](https://github.com/Philhoels/tensorflow-in-practice/tree/master/TensorFlow%20in%20Practice%20Specialization/Course%204%20-%20Sequences%2C%20Time%20Series%2C%20Prediction)**
 
 #### What I learned
 
